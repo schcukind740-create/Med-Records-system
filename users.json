@@ -1,0 +1,44 @@
+{
+  "admin": {
+    "password": "3cf89d8773308f0d1b2e716978638ada3d60504136b86d3deb5851d1068266fa",
+    "role": "admin",
+    "full_name": "Системный администратор",
+    "created_at": "2024-01-15 10:30:00",
+    "last_login": "2025-12-17 06:53:27"
+  },
+  "dr_smirnova": {
+    "password": "3cf89d8773308f0d1b2e716978638ada3d60504136b86d3deb5851d1068266fa",
+    "role": "doctor",
+    "full_name": "Смирнова Анна Петровна",
+    "created_at": "2024-01-15 11:00:00",
+    "last_login": "2024-01-15 14:30:10"
+  },
+  "nurse_petrova": {
+    "password": "3cf89d8773308f0d1b2e716978638ada3d60504136b86d3deb5851d1068266fa",
+    "role": "nurse",
+    "full_name": "Петрова Мария Сергеевна",
+    "created_at": "2024-01-15 11:05:00",
+    "last_login": "2024-01-15 14:20:15"
+  },
+  "patient_ivanov": {
+    "password": "3cf89d8773308f0d1b2e716978638ada3d60504136b86d3deb5851d1068266fa",
+    "role": "patient",
+    "full_name": "Иванов Иван Иванович",
+    "created_at": "2024-01-15 11:10:00",
+    "last_login": "2025-12-17 06:43:00"
+  },
+  "patient_sidorova": {
+    "password": "3cf89d8773308f0d1b2e716978638ada3d60504136b86d3deb5851d1068266fa",
+    "role": "patient",
+    "full_name": "Сидорова Ольга Владимировна",
+    "created_at": "2024-01-15 11:15:00",
+    "last_login": "2025-12-17 06:54:52"
+  },
+  "piter": {
+    "password": "3cf89d8773308f0d1b2e716978638ada3d60504136b86d3deb5851d1068266fa",
+    "role": "patient",
+    "full_name": "Петр",
+    "created_at": "2025-12-17 06:42:03",
+    "last_login": null
+  }
+}

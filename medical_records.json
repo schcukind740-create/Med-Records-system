@@ -1,0 +1,150 @@
+{
+  "a1b2c3d4": {
+    "username": "patient_ivanov",
+    "full_name": "Иванов Иван Иванович",
+    "personal_info": {
+      "birth_date": "1985-05-15",
+      "gender": "Мужской",
+      "address": "ул. Ленина, д. 10, кв. 25, Москва",
+      "phone": "+7 999 123-45-67",
+      "blood_type": "A(II) Rh+"
+    },
+    "medical_history": [
+      {
+        "date": "2024-01-10",
+        "doctor": "dr_smirnova",
+        "diagnosis": "ОРВИ, острое респираторное заболевание",
+        "treatment": "Постельный режим, обильное питье, парацетамол 500мг 3 раза в день"
+      },
+      {
+        "date": "2023-11-05",
+        "doctor": "dr_smirnova",
+        "diagnosis": "Гипертоническая болезнь I стадии",
+        "treatment": "Эналаприл 5мг утром, контроль давления 2 раза в день"
+      }
+    ],
+    "allergies": [
+      "Пенициллин",
+      "Пыльца березы",
+      "Клубника"
+    ],
+    "medications": [
+      "Эналаприл 5мг - ежедневно утром",
+      "Аспирин кардио 100мг - ежедневно",
+      "Витамин D 2000 ME - ежедневно"
+    ],
+    "appointments": [
+      {
+        "date": "2024-01-20",
+        "doctor": "dr_smirnova",
+        "reason": "Плановый осмотр, контроль АД"
+      },
+      {
+        "date": "2024-02-15",
+        "doctor": "dr_smirnova",
+        "reason": "Повторный прием по гипертонии"
+      }
+    ],
+    "created_at": "2024-01-15 11:10:00",
+    "updated_at": "2024-01-15 14:15:30"
+  },
+  "e5f6g7h8": {
+    "username": "patient_sidorova",
+    "full_name": "Сидорова Ольга Владимировна",
+    "personal_info": {
+      "birth_date": "1990-08-22",
+      "gender": "Женский",
+      "address": "пр. Мира, д. 45, кв. 12, Москва",
+      "phone": "+7 987 654-32-10",
+      "blood_type": "O(I) Rh-"
+    },
+    "medical_history": [
+      {
+        "date": "2024-01-12",
+        "doctor": "dr_smirnova",
+        "diagnosis": "Бронхит, острый",
+        "treatment": "Азитромицин 500мг 1 раз в день, амброксол, ингаляции"
+      },
+      {
+        "date": "2023-09-18",
+        "doctor": "dr_smirnova",
+        "diagnosis": "Железодефицитная анемия",
+        "treatment": "Феррум-лек 100мг 2 раза в день, витамин C"
+      }
+    ],
+    "allergies": [
+      "Аспирин",
+      "Йод",
+      "Шерсть животных"
+    ],
+    "medications": [
+      "Феррум-лек 100мг - 2 раза в день",
+      "Кальций D3 - ежедневно",
+      "Магний B6 - ежедневно"
+    ],
+    "appointments": [
+      {
+        "date": "2024-01-25",
+        "doctor": "dr_smirnova",
+        "reason": "Контрольный прием после бронхита"
+      },
+      {
+        "date": "2024-02-10",
+        "doctor": "dr_smirnova",
+        "reason": "Контроль гемоглобина"
+      }
+    ],
+    "created_at": "2024-01-15 11:15:00",
+    "updated_at": "2024-01-15 14:10:45"
+  },
+  "i9j0k1l2": {
+    "username": "petrov_patient",
+    "full_name": "Петров Алексей Викторович",
+    "personal_info": {
+      "birth_date": "1978-03-10",
+      "gender": "Мужской",
+      "address": "ул. Пушкина, д. 15, кв. 8, Москва",
+      "phone": "+7 926 111-22-33",
+      "blood_type": "B(III) Rh+"
+    },
+    "medical_history": [
+      {
+        "date": "2024-01-14",
+        "doctor": "dr_smirnova",
+        "diagnosis": "Сахарный диабет 2 типа",
+        "treatment": "Метформин 850мг 2 раза в день, диета №9"
+      }
+    ],
+    "allergies": [],
+    "medications": [
+      "Метформин 850мг - 2 раза в день",
+      "Эналаприл 10мг - утром"
+    ],
+    "appointments": [
+      {
+        "date": "2024-01-28",
+        "doctor": "dr_smirnova",
+        "reason": "Контроль глюкозы крови"
+      }
+    ],
+    "created_at": "2024-01-15 13:20:00",
+    "updated_at": "2024-01-15 13:20:00"
+  },
+  "f52b1d3c": {
+    "username": "piter",
+    "full_name": "Петр",
+    "personal_info": {
+      "birth_date": "",
+      "gender": "",
+      "address": "",
+      "phone": "",
+      "blood_type": ""
+    },
+    "medical_history": [],
+    "allergies": [],
+    "medications": [],
+    "appointments": [],
+    "created_at": "2025-12-17 06:42:03",
+    "updated_at": "2025-12-17 06:42:03"
+  }
+}
